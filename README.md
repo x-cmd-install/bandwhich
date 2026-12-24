@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,189 · **Forks**: 354 · **Open issues**: 185 · **Contributors**: 51
+- **Stars**: 12,188 · **Forks**: 354 · **Open issues**: 186 · **Contributors**: 51
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 226 · **Open PRs**: 25 · **Closed issues**: 152 · **Open issues**: 33 · **Commits**: 663
+- **Releases**: 29 · **Merged PRs**: 226 · **Open PRs**: 25 · **Closed issues**: 152 · **Open issues**: 34 · **Commits**: 663
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-24 | 0 | 0 | 4 | 0 | 1 | 0 |
-| last180d | 2026-06-26 | 0 | 0 | 9 | 0 | 1 | 0 |
-| 360d | 2025-12-28 | 0 | 8 | 20 | 2 | 2 | 16 |
-| last720d | 2025-01-02 | 0 | 13 | 22 | 3 | 6 | 40 |
+| 30d | 2026-11-24 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-25 | 0 | 0 | 2 | 0 | 1 | 0 |
+| 90d | 2026-09-25 | 0 | 0 | 4 | 0 | 2 | 0 |
+| last180d | 2026-06-27 | 0 | 0 | 9 | 0 | 2 | 0 |
+| 360d | 2025-12-29 | 0 | 8 | 20 | 2 | 3 | 16 |
+| last720d | 2025-01-03 | 0 | 13 | 22 | 3 | 7 | 40 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for bandwhich lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:57:49Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:59:01Z._
