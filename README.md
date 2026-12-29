@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 226 · **Open PRs**: 28 · **Closed issues**: 152 · **Open issues**: 34 · **Commits**: 663
+- **Releases**: 29 · **Merged PRs**: 226 · **Open PRs**: 27 · **Closed issues**: 152 · **Open issues**: 34 · **Commits**: 663
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 5 | 0 | 1 | 0 |
-| last60d | 2026-10-29 | 0 | 0 | 5 | 0 | 1 | 0 |
-| 90d | 2026-09-29 | 0 | 0 | 5 | 0 | 2 | 0 |
-| last180d | 2026-07-01 | 0 | 0 | 12 | 0 | 2 | 0 |
-| 360d | 2026-01-02 | 0 | 7 | 23 | 2 | 3 | 15 |
-| last720d | 2025-01-07 | 0 | 13 | 25 | 3 | 7 | 40 |
+| 30d | 2026-11-29 | 0 | 0 | 4 | 0 | 1 | 0 |
+| last60d | 2026-10-30 | 0 | 0 | 4 | 0 | 1 | 0 |
+| 90d | 2026-09-30 | 0 | 0 | 4 | 0 | 2 | 0 |
+| last180d | 2026-07-02 | 0 | 0 | 11 | 0 | 2 | 0 |
+| 360d | 2026-01-03 | 0 | 7 | 22 | 2 | 3 | 0 |
+| last720d | 2025-01-08 | 0 | 13 | 24 | 3 | 7 | 40 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for bandwhich lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:53:37Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:18:49Z._
