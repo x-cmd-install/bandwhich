@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,198 · **Forks**: 357 · **Open issues**: 186 · **Contributors**: 51
+- **Stars**: 12,197 · **Forks**: 357 · **Open issues**: 186 · **Contributors**: 51
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 4 | 0 | 1 | 0 |
-| last60d | 2026-11-02 | 0 | 0 | 4 | 0 | 1 | 0 |
-| 90d | 2026-10-03 | 0 | 0 | 4 | 0 | 2 | 0 |
-| last180d | 2026-07-05 | 0 | 0 | 11 | 0 | 2 | 0 |
-| 360d | 2026-01-06 | 0 | 7 | 22 | 2 | 3 | 15 |
-| last720d | 2025-01-11 | 0 | 13 | 24 | 3 | 7 | 40 |
+| 30d | 2026-12-03 | 0 | 0 | 4 | 0 | 1 | 0 |
+| last60d | 2026-11-03 | 0 | 0 | 4 | 0 | 1 | 0 |
+| 90d | 2026-10-04 | 0 | 0 | 4 | 0 | 2 | 0 |
+| last180d | 2026-07-06 | 0 | 0 | 10 | 0 | 2 | 0 |
+| 360d | 2026-01-07 | 0 | 7 | 22 | 2 | 3 | 15 |
+| last720d | 2025-01-12 | 0 | 13 | 24 | 3 | 7 | 40 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for bandwhich lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T08:00:45Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:29:57Z._
